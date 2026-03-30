@@ -13,10 +13,10 @@ function Footer() {
       {/* المحتوى */}
       <div className="relative text-center px-4">
         <h1 className="text-3xl md:text-5xl font-bold mb-4">
-          Welcome to My Website
+          THE BEST STORY
         </h1>
         <p className="text-lg md:text-xl max-w-xl mx-auto">
-          This is a beautiful footer section with a background image and overlay text.
+          This is a beautiful STORY  WITH YOU AND THE STORY NOT END YET.
         </p>
       </div>
     </div>
